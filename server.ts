@@ -1161,11 +1161,7 @@ app.post('/api/background/sync-and-compress', async (req, res) => {
             compressedText = response.text.trim();
             concepts = compressedText.split('\n').slice(0, 3).join(', ').replace(/[*#-]/g, '').trim();
           }
-        } catch (e: any) {
-          if (e?.status === 'RESOURCE_EXHAUSTED' || e?.status === 429 || (e?.message && e.message.includes('429'))) {
-             console.warn('[Background NLP Compression] Gemini call failed due to quota (429), bypassing remaining notes.');
-             break;
-          }
+        } catch (e) {
           console.warn('[Background NLP Compression] Gemini call failed, using text snippet:', e);
         }
       } else {

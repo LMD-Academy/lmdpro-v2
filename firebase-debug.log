@@ -1,0 +1,106 @@
+[debug] [2026-07-27T15:19:41.228Z] ----------------------------------------------------------------------
+[debug] [2026-07-27T15:19:41.232Z] Command:       C:\node.js\node.exe C:\Users\LMDproSupport\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-07-27T15:19:41.232Z] CLI Version:   15.24.0
+[debug] [2026-07-27T15:19:41.232Z] Platform:      win32
+[debug] [2026-07-27T15:19:41.233Z] Node Version:  v26.5.0
+[debug] [2026-07-27T15:19:41.233Z] Detected Agent: unknown
+[debug] [2026-07-27T15:19:41.233Z] Time:          Mon Jul 27 2026 18:19:41 GMT+0300 (GMT+03:00)
+[debug] [2026-07-27T15:19:41.233Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\LMDpro
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-07-27T15:22:34.697Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-07-27T15:22:34.698Z] > authorizing via signed-in user (shillann.b@gmail.com)
+[debug] [2026-07-27T15:22:34.782Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:34.783Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:34.786Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-07-27T15:22:35.786Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-07-27T15:22:35.786Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Dataconnect Setup
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2026-07-27T15:22:47.102Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:47.102Z] Checked if tokens are valid: true, expires at: 1785169133830
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2026-07-27T15:22:47.108Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:47.108Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:47.110Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-07-27T15:22:47.110Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:22:47.112Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com [none]
+[debug] [2026-07-27T15:22:47.112Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:22:48.184Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com 200
+[debug] [2026-07-27T15:22:48.184Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2026-07-27T15:22:48.189Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:48.189Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:48.189Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com:enable [none]
+[debug] [2026-07-27T15:22:48.189Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com:enable  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:22:48.194Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-07-27T15:22:48.194Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2026-07-27T15:22:48.196Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:48.196Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:48.196Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2026-07-27T15:22:48.196Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com:enable  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:22:49.026Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com:enable 200
+[debug] [2026-07-27T15:22:49.026Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/sqladmin.googleapis.com:enable [omitted]
+[debug] [2026-07-27T15:22:49.619Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2026-07-27T15:22:49.619Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2026-07-27T15:22:59.643Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:59.645Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:22:59.645Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations/-/services [none]
+[debug] [2026-07-27T15:23:00.938Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations/-/services 200
+[debug] [2026-07-27T15:23:00.938Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations/-/services {}
+[debug] [2026-07-27T15:23:18.980Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:18.980Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:18.981Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com [none]
+[debug] [2026-07-27T15:23:18.981Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:23:19.413Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com 200
+[debug] [2026-07-27T15:23:19.413Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com [omitted]
+[debug] [2026-07-27T15:23:19.414Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:19.414Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:19.414Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com:enable [none]
+[debug] [2026-07-27T15:23:19.414Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com:enable  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:23:20.917Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com:enable 200
+[debug] [2026-07-27T15:23:20.917Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/gen-lang-client-0829963826/services/cloudbilling.googleapis.com:enable [omitted]
+[debug] [2026-07-27T15:23:30.953Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:30.954Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:30.954Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/gen-lang-client-0829963826/billingInfo [none]
+[debug] [2026-07-27T15:23:30.954Z] >>> [apiv2][(partial)header] GET https://cloudbilling.googleapis.com/v1/projects/gen-lang-client-0829963826/billingInfo  x-goog-user-project=gen-lang-client-0829963826
+[debug] [2026-07-27T15:23:32.202Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/gen-lang-client-0829963826/billingInfo 200
+[debug] [2026-07-27T15:23:32.203Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/gen-lang-client-0829963826/billingInfo {"name":"projects/gen-lang-client-0829963826/billingInfo","projectId":"gen-lang-client-0829963826","billingAccountName":"billingAccounts/016B25-BFDCDD-EFF708","billingEnabled":true}
+[debug] [2026-07-27T15:23:32.204Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:32.204Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:32.205Z] >>> [apiv2][query] GET https://monitoring.googleapis.com/v3/projects/gen-lang-client-0829963826/timeSeries/ filter=metric.type%3D%22serviceruntime.googleapis.com%2Fquota%2Fallocation%2Fusage%22+AND+metric.label.quota_metric+%3D+%22sqladmin.googleapis.com%2Ffdc_lifetime_free_trial_per_project%22&interval.endTime=2026-07-27T15%3A23%3A32.203Z&interval.startTime=2026-07-20T15%3A23%3A32.203Z
+[debug] [2026-07-27T15:23:33.603Z] <<< [apiv2][status] GET https://monitoring.googleapis.com/v3/projects/gen-lang-client-0829963826/timeSeries/ 200
+[debug] [2026-07-27T15:23:33.603Z] <<< [apiv2][body] GET https://monitoring.googleapis.com/v3/projects/gen-lang-client-0829963826/timeSeries/ {"unit":"1"}
+[info] +  dataconnect: CloudSQL no cost trial available! 
+[debug] [2026-07-27T15:23:33.605Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:33.605Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:33.605Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/gen-lang-client-0829963826/instances [none]
+[debug] [2026-07-27T15:23:35.102Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/gen-lang-client-0829963826/instances 200
+[debug] [2026-07-27T15:23:35.102Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/gen-lang-client-0829963826/instances {}
+[debug] [2026-07-27T15:23:35.102Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:35.103Z] Checked if tokens are valid: true, expires at: 1785169133830
+[debug] [2026-07-27T15:23:35.103Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations [none]
+[debug] [2026-07-27T15:23:35.408Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations 200
+[debug] [2026-07-27T15:23:35.408Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/gen-lang-client-0829963826/locations {"locations":[{"name":"projects/gen-lang-client-0829963826/locations/asia-east1","locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/gen-lang-client-0829963826/locations/asia-east2","locationId":"asia-east2","displayName":"Hong Kong"},{"name":"projects/gen-lang-client-0829963826/locations/asia-northeast1","locationId":"asia-northeast1","displayName":"Tokyo"},{"name":"projects/gen-lang-client-0829963826/locations/asia-northeast2","locationId":"asia-northeast2","displayName":"Osaka"},{"name":"projects/gen-lang-client-0829963826/locations/asia-northeast3","locationId":"asia-northeast3","displayName":"Seoul"},{"name":"projects/gen-lang-client-0829963826/locations/asia-south1","locationId":"asia-south1","displayName":"Mumbai"},{"name":"projects/gen-lang-client-0829963826/locations/asia-southeast1","locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/gen-lang-client-0829963826/locations/asia-southeast2","locationId":"asia-southeast2","displayName":"Jakarta"},{"name":"projects/gen-lang-client-0829963826/locations/australia-southeast1","locationId":"australia-southeast1","displayName":"Sydney"},{"name":"projects/gen-lang-client-0829963826/locations/australia-southeast2","locationId":"australia-southeast2","displayName":"Melbourne"},{"name":"projects/gen-lang-client-0829963826/locations/europe-central2","locationId":"europe-central2","displayName":"Warsaw"},{"name":"projects/gen-lang-client-0829963826/locations/europe-north1","locationId":"europe-north1","displayName":"Finland"},{"name":"projects/gen-lang-client-0829963826/locations/europe-southwest1","locationId":"europe-southwest1","displayName":"Madrid"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west1","locationId":"europe-west1","displayName":"Belgium"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west2","locationId":"europe-west2","displayName":"London"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west3","locationId":"europe-west3","displayName":"Frankfurt"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west4","locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west6","locationId":"europe-west6","displayName":"Zurich"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west8","locationId":"europe-west8","displayName":"Milan"},{"name":"projects/gen-lang-client-0829963826/locations/europe-west9","locationId":"europe-west9","displayName":"Paris"},{"name":"projects/gen-lang-client-0829963826/locations/me-west1","locationId":"me-west1","displayName":"Tel Aviv"},{"name":"projects/gen-lang-client-0829963826/locations/northamerica-northeast1","locationId":"northamerica-northeast1","displayName":"Montréal"},{"name":"projects/gen-lang-client-0829963826/locations/northamerica-northeast2","locationId":"northamerica-northeast2","displayName":"Toronto"},{"name":"projects/gen-lang-client-0829963826/locations/southamerica-east1","locationId":"southamerica-east1","displayName":"São Paulo"},{"name":"projects/gen-lang-client-0829963826/locations/southamerica-west1","locationId":"southamerica-west1","displayName":"Santiago"},{"name":"projects/gen-lang-client-0829963826/locations/us-central1","locationId":"us-central1","displayName":"Iowa"},{"name":"projects/gen-lang-client-0829963826/locations/us-east1","locationId":"us-east1","displayName":"South Carolina"},{"name":"projects/gen-lang-client-0829963826/locations/us-east4","locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/gen-lang-client-0829963826/locations/us-south1","locationId":"us-south1","displayName":"Dallas"},{"name":"projects/gen-lang-client-0829963826/locations/us-west1","locationId":"us-west1","displayName":"Oregon"},{"name":"projects/gen-lang-client-0829963826/locations/us-west2","locationId":"us-west2","displayName":"Los Angeles"},{"name":"projects/gen-lang-client-0829963826/locations/us-west3","locationId":"us-west3","displayName":"Salt Lake City"},{"name":"projects/gen-lang-client-0829963826/locations/us-west4","locationId":"us-west4","displayName":"Las Vegas"}]}
